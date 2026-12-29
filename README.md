@@ -34,7 +34,7 @@ Foundational firmware exercises built to interface and test STM32 peripherals be
 ## How to Run
 1. Clone this repository:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/Sangeeth626/Emertxe-Internship
    ```
 2. Open **STM32CubeIDE** and set the cloned folder as your workspace.
 3. Import the required project folder (`File` -> `Open Projects from File System...`).
