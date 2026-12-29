@@ -1,0 +1,13 @@
+# STM32CubeIDE Workspace metadata
+.metadata/
+
+# Build output directories
+Debug/
+Release/
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.o
+*.d
